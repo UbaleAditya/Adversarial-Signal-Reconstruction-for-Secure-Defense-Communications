@@ -1,0 +1,6 @@
+tensorflow
+streamlit
+pyaudio
+plotly
+numpy
+matplotlib
